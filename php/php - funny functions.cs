@@ -1,0 +1,2 @@
+# PHP - FUNNY FUNCTIONS
+
